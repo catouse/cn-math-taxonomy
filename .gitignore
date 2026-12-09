@@ -1,5 +1,6 @@
 node_modules/
 kp-out/
+dist/
 .DS_Store
 *.log
 claude*.log
