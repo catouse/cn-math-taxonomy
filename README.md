@@ -1,9 +1,5 @@
 # 中小学·高中知识图谱（数学 + 语文 + 科学 + 英语 + 物理 + 历史 + 地理 + 生物 + 化学 + 道德与法治 + 思想政治）
 
-**本站入口**　[math.catou.se](https://math.catou.se/) · [知识点索引](https://math.catou.se/kp/) · [自适应诊断](https://math.catou.se/diagnose/)
-
-本 fork 使用肖杨按 CC BY-NC 4.0 发布的[拆分前端](https://github.com/xiaoyang111222/cn-math-taxonomy/tree/pre-split-2026-11-25)，站点文件位于 `site/`，学习记录保存在浏览器本地。每次推送到本仓库的 `main`，Cloudflare Pages 都会运行 `python3 scripts/build-pages.py`，从当前 `data/` 生成题库和知识点页面，发布 `dist/`。
-
 11 个学科的知识图谱：4,234 个知识点、6,671 条先修关系、17,104 道题，按国家课程标准逐条核对，附自适应前置诊断与题库。[在线试用 math.pansgo.com](https://math.pansgo.com/)。
 
 ## 数据快速开始
